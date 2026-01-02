@@ -1,0 +1,274 @@
+================================================================================
+DAILY TRADING CHECKLIST
+Print this and keep it visible. Complete every day.
+================================================================================
+
+DATE: _______________
+MARKET CONDITIONS: ☐ Bull  ☐ Sideways  ☐ Bear
+
+================================================================================
+MORNING ROUTINE (15 minutes)
+================================================================================
+
+☐ Check market news
+  Any major overnight news? ________________________________________
+  Relevant to my holdings? YES / NO
+  Action needed? YES / NO (if yes, what?) ___________________________
+
+☐ Review open positions
+  Stock 1: _____________ Price: _____ Stop: _____ Target: _____
+    Thesis intact? YES / NO. Notes: _________________________________
+
+  Stock 2: _____________ Price: _____ Stop: _____ Target: _____
+    Thesis intact? YES / NO. Notes: _________________________________
+
+  Stock 3: _____________ Price: _____ Stop: _____ Target: _____
+    Thesis intact? YES / NO. Notes: _________________________________
+
+☐ Check for any stocks hit stop losses
+  Any stopped out today? YES / NO
+  If YES, which? _____________ Exit price: _______ Loss: _______
+  Document what went wrong: ________________________________________
+
+☐ Check watchlist for changes
+  Any framework scores changed significantly? YES / NO
+  New candidates to consider? YES / NO
+  If YES: ________________________________________________________________
+
+
+================================================================================
+PRE-MARKET SETUP (If you're active in pre-market)
+================================================================================
+
+☐ Set price alerts
+  Entry levels set? YES / NO
+  Stop levels set? YES / NO
+  Target levels set? YES / NO
+
+☐ Check for earnings announcements
+  Any earnings today? YES / NO
+  Any earnings this week? YES / NO
+  Affected any of my holdings? YES / NO
+
+
+================================================================================
+DURING MARKET HOURS (Check as needed)
+================================================================================
+
+☐ Monitor positions (every 30 min if trading actively)
+  Position 1: _____________ Current price: _____ Status: □ Good  □ Concern
+
+  Position 2: _____________ Current price: _____ Status: □ Good  □ Concern
+
+  Position 3: _____________ Current price: _____ Status: □ Good  □ Concern
+
+☐ Watch for technical breakouts
+  Any of my watchlist stocks breaking above resistance? YES / NO
+  If YES: Stock ____________ Action: ☐ Enter  ☐ Watch  ☐ Skip
+
+☐ Monitor sector strength
+  Are AI stocks (sector focus) performing? ☐ Strong  ☐ Neutral  ☐ Weak
+
+☐ Any unexpected news?
+  ________________________________________________________________
+  Impact on my positions? HIGH / MEDIUM / LOW
+  Action needed? YES / NO
+
+
+================================================================================
+AFTER MARKET CLOSES (30 minutes)
+================================================================================
+
+☐ Close all positions
+  Positions closed today? YES / NO
+  How many wins? _____ How many losses? _____
+
+☐ Document any trades
+  Trade 1: Entry at ______ Exit at ______ Return: +/- ____% Date: ______
+           Framework score was: ____/100
+           Thesis: ___________________________________________________
+
+  Trade 2: Entry at ______ Exit at ______ Return: +/- ____% Date: ______
+           Framework score was: ____/100
+           Thesis: ___________________________________________________
+
+☐ Update tracking spreadsheet
+  ☐ New positions logged
+  ☐ Closed trades documented
+  ☐ Notes updated
+  ☐ Prices current as of market close
+
+☐ Review day's performance
+  Today's overall return: +/- ______%
+  Best trade: ________________ +/- ______%
+  Worst trade: ________________ +/- ______%
+  What worked today? _____________________________________________
+  What didn't work? ______________________________________________
+
+
+================================================================================
+THURSDAY/FRIDAY WEEKLY SUMMARY
+================================================================================
+
+☐ Screen for new candidates
+  Sectors to focus on this week: _____________________________________
+  New candidates found? YES / NO
+  Top 3 to research: 1) _________ 2) _________ 3) _________
+
+☐ Update watchlist scores
+  MU score: ____ / 100
+  BROS score: ____ / 100
+  [Other stocks]:
+    ________________ score: ____ / 100
+    ________________ score: ____ / 100
+
+☐ Prepare for next week
+  Upcoming earnings announcements? YES / NO
+  Which stocks? __________________________________________________
+  Could impact any of my holdings? YES / NO
+
+☐ Review week's P&L
+  Total trades this week: _____
+  Wins: _____ Losses: _____ Win rate: _____%
+  Best performer: _________________ +/- _____%
+  Worst performer: _________________ +/- _____%
+  Weekly return: +/- ______%
+
+☐ Publish content (if applicable)
+  ☐ Twitter thread posted (what topic?) _____________________________
+  ☐ Case study written (on which stock?) ____________________________
+  ☐ Newsletter drafted (due date: ____________)
+
+
+================================================================================
+WEEKLY FRAMEWORK REVIEW (Friday/Sunday)
+================================================================================
+
+☐ Analyze this week's trades
+  Did high-scoring stocks (85+) outperform? YES / NO
+  Did low-scoring stocks (<70) underperform? YES / NO
+  Any surprises? _____________________________________________________
+
+☐ Framework accuracy check
+  % of 90+ scores that won: _____%
+  % of 70-85 scores that won: _____%
+  % of <70 scores that won: _____%
+
+  Should I adjust any weights? YES / NO
+  If yes, what? _______________________________________________________
+
+☐ Sector performance
+  Which sectors outperformed this week? ______________________________
+  Which underperformed? _______________________________________________
+  Should I adjust focus next week? YES / NO
+
+
+================================================================================
+IMPORTANT RULES (Repeat to yourself daily)
+================================================================================
+
+✓ DISCIPLINE OVER EMOTION
+  - Follow the framework, not my gut
+  - Stick to position sizing rules
+  - Take profits when targets hit
+  - Cut losses at stops (no exceptions)
+
+✓ DOCUMENTATION MATTERS
+  - Every trade logged
+  - Every thesis documented
+  - Every result analyzed
+  - Learning compounds over time
+
+✓ POSITION SIZING PREVENTS BLOWUPS
+  - Never more than 5% per position
+  - Size based on risk, not conviction
+  - One bad trade doesn't wipe out portfolio
+
+✓ PROCESS > OUTCOMES
+  - Focus on good decisions, not lucky trades
+  - Some winning setups lose money (bad timing)
+  - Some losing setups win money (luck)
+  - Judge yourself by process quality
+
+✓ CONSISTENCY IS THE EDGE
+  - Same framework every week
+  - Same sizing rules every trade
+  - Same documentation every entry
+  - Small consistent wins beat lottery tickets
+
+
+================================================================================
+RED FLAGS - STOP EVERYTHING IF:
+================================================================================
+
+🚨 EMOTIONAL TRADING
+  You feel "confident" about a stock (emotions high)
+    → Sit on hands, follow framework instead
+
+🚨 OVERSIZING
+  You put > 5% in a single position (concentration risk)
+    → Reduce position immediately
+
+🚨 THESIS BROKEN
+  Company misses earnings or news changes story
+    → Exit position (framework says score dropped)
+
+🚨 STOP LOSS BREACHED
+  Position hit stop loss price
+    → Exit immediately (NO EXCEPTIONS)
+
+🚨 FRAMEWORK OVERRIDE
+  You're buying stocks with scores < 70
+    → Stop. Go back to framework. Discipline matters.
+
+🚨 LOSING STREAK
+  More than 3 losses in a row
+    → Pause trading. Review what's wrong. Don't add positions.
+
+
+================================================================================
+DAILY GOALS (What Success Looks Like)
+================================================================================
+
+✓ Stuck to framework (didn't override based on feelings)
+✓ Took profits when targets hit
+✓ Cut losses at stops
+✓ Documented every action
+✓ Reviewed what worked + what didn't
+✓ Adjusted next day's approach based on learning
+
+NOT success:
+✗ Made money on a bad trade (luck)
+✗ Avoided loss by luck (not management)
+✗ Overthought a position
+✗ Chased a stock
+✗ Didn't document anything
+
+
+================================================================================
+NOTES FOR TODAY:
+================================================================================
+
+Market sentiment: _______________________________________________________
+Opportunities spotted: _________________________________________________
+Lessons from today: _____________________________________________________
+Adjustment for tomorrow: ________________________________________________
+Confidence level (1-10): _______
+
+
+================================================================================
+REMEMBER:
+
+"The goal isn't to be right. The goal is to be systematic.
+ Systematic beats emotional. Every time.
+
+ Small consistent wins compound into wealth.
+ One huge loss wipes out 20 small wins.
+
+ Process > outcomes.
+ Discipline > talent.
+ Consistency > luck."
+
+================================================================================
+
+Print this checklist. Use it daily. Your future self will thank you.

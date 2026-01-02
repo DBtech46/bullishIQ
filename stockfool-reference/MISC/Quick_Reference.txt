@@ -1,0 +1,355 @@
+================================================================================
+QUICK REFERENCE GUIDE - FRAMEWORK AT A GLANCE
+================================================================================
+
+FRAMEWORK SCORE FORMULA
+================================================================================
+
+Total Score = (F_Score × 0.50) + (V_Score × 0.20) + (M_Score × 0.20) + (I_Score × 0.10)
+
+Where each score is 0-5 scale, convert to 0-100 by multiplying final result by 20
+
+Interpretation:
+  90-100: STRONG BUY (enter immediately)
+  80-90:  BUY (wait for dip or technical confirmation)
+  70-80:  HOLD (monitor, enter if improves)
+  60-70:  WATCH (don't enter new positions)
+  <60:    AVOID or SELL if already holding
+
+
+QUICK SCORING REFERENCE
+================================================================================
+
+FUNDAMENTALS (F_Score) - Is the company growing profitably?
+
+5 Points: >30% revenue growth + >30% EPS growth + >20% margins + >20% ROE
+4 Points: 20-30% revenue growth + 20-30% EPS + 10-20% margins + 15-20% ROE
+3 Points: 15-20% revenue growth + 15-20% EPS + 5-10% margins + 10-15% ROE
+2 Points: 10-15% revenue growth + losses starting to turn positive
+1 Point:  Declining revenues or negative ROE
+
+Red Flags That = 1 or 2 only:
+  - Negative free cash flow (burning cash)
+  - Declining margins (losing pricing power)
+  - Rising debt (financial risk)
+  - Negative earnings outlook
+
+
+VALUATION (V_Score) - Is it reasonably priced?
+
+5 Points: PEG < 0.8 (UNDERVALUED)
+4 Points: PEG 0.8-1.2 (FAIR VALUE)
+3 Points: PEG 1.2-1.8 (REASONABLE)
+2 Points: PEG 1.8-2.5 (PRICEY)
+1 Point:  PEG > 2.5 (EXPENSIVE - avoid)
+
+No Earnings = 2 (can't calculate PEG, assume higher risk)
+
+PEG Calculation: P/E Ratio ÷ EPS Growth Rate
+Example: Stock at P/E 25 growing 50% = PEG 0.50 (5 points!)
+
+
+MOMENTUM (M_Score) - Is the market confirming the growth story?
+
+5 Points: Above 50 & 200 day SMA + 6-month RS > +30% + volume confirming
+4 Points: Above both SMAs + 6-month RS +10% to +30% + decent volume
+3 Points: Above 200 but below 50 (pullback in uptrend) + neutral volume
+2 Points: Below 200 day SMA but trending higher (recovery mode)
+1 Point:  In clear downtrend (avoid even if fundamentals good)
+
+Technical Confirmation:
+  ✓ Price > 50-day moving average (intermediate trend up)
+  ✓ Price > 200-day moving average (long-term trend up)
+  ✓ Higher lows pattern (supporting higher prices)
+  ✓ Volume increasing on up days (institutional buying)
+
+
+INDUSTRY (I_Score) - Is the company riding a big tailwind?
+
+5 Points: TAM > $100B + expanding + clear competitive advantage
+4 Points: TAM > $50B + growing + some defensibility
+3 Points: TAM > $20B + stable + competing in crowded field
+2 Points: TAM < $20B or declining + high competition
+1 Point:  Commodity business (anyone can do what they do)
+
+Best Sectors for High Growth (2025):
+  - AI/Semiconductors (HBM shortage, TAM expanding)
+  - Cloud/SaaS (digital transformation tailwind)
+  - Fintech (cash to digital conversion)
+  - Biotech (aging population TAM)
+  - Renewable energy (clean energy TAM)
+
+
+DECISION MATRIX
+================================================================================
+
+Score 95-100:  Buy NOW (or on minor dip)
+               Position size: 3-5% (core holding)
+               Stop loss: 5-8%
+               Entry: Current price acceptable
+
+Score 85-90:   Buy on DIPS or CONFIRMATION
+               Position size: 2-3% (solid position)
+               Stop loss: 8-10%
+               Entry: Wait for 5-10% pullback or technical breakout
+
+Score 75-85:   HOLD if own it / WATCH if don't
+               Position size: 1-2% if you must
+               Stop loss: 10-12%
+               Entry: Wait for clear technical setup
+
+Score 70-75:   WATCH (don't add new positions)
+               Focus elsewhere
+               Only buy if score improves
+
+Score <70:     AVOID or EXIT if holding
+               Better opportunities exist
+               Move capital to higher-scoring stocks
+
+
+SCORING SHORTCUTS WHEN IN A HURRY
+================================================================================
+
+Quick 5-Minute Scoring:
+
+1. GROWTH CHECK:
+   Revenue growth > 20%? → 4 points
+   Revenue growth < 20%? → 2 points
+   (Check Yahoo Finance → Statistics)
+
+2. PROFITABILITY CHECK:
+   Profit margin > 10%? → Add 1 point
+   Profit margin < 0%? → Subtract 1 point
+   ROE > 15%? → Add 1 point
+   (Yahoo Finance → Statistics)
+
+3. VALUATION CHECK:
+   Calculate PEG = P/E ÷ EPS growth
+   PEG < 1.0? → 5 points (BUY)
+   PEG 1.0-1.5? → 3 points (FAIR)
+   PEG > 2.0? → 1 point (AVOID)
+
+4. MOMENTUM CHECK:
+   Price > 200-day SMA? → Add 1 point
+   Price above recent resistance? → Add 1 point
+   Volume on updays > volume on downdays? → Add 1 point
+
+5. INDUSTRY CHECK:
+   Google "[Sector] market size 2025" → Is TAM >$50B?
+   If YES → 4 points
+   If NO or declining → 1 point
+
+Rough score = (F + V + M + I) / 4 × 20 out of 100
+
+
+WHEN TO BUY - TECHNICAL ENTRY SIGNALS
+================================================================================
+
+AGGRESSIVE ENTRY (Buy immediately):
+  □ Stock just broke above 52-week high on volume
+  □ Earnings just beat estimates + raised guidance
+  □ Score >= 85 + stock above 50-day SMA
+
+CONSERVATIVE ENTRY (Wait for pullback):
+  □ Buy dip to 50-day moving average
+  □ Buy test of recent support level
+  □ Buy on any 5-10% pullback if score >= 80
+
+DON'T BUY (Wait or skip):
+  □ Stock below 200-day SMA (trend broken)
+  □ Stock at multi-year highs with extended move
+  □ Score < 70 (better opportunities elsewhere)
+
+
+POSITION SIZING QUICK RULES
+================================================================================
+
+Never size based on conviction - size based on risk:
+
+Position Size = (Max Risk $ Per Trade) / (Price - Stop Loss Price)
+
+Example:
+  - Max risk: $500 per trade
+  - Entry price: $100
+  - Stop loss: $90
+  - Risk per share: $10
+  - Position size: $500 ÷ $10 = 50 shares = 0.5% of $1M portfolio
+
+This = Objective, risk-managed sizing
+
+
+FRAMEWORK ADJUSTMENT OVER TIME
+================================================================================
+
+First 10 trades: Don't change anything
+  - Let the framework prove itself
+  - Document every trade
+  - Note what's correct/incorrect
+
+After 10-20 trades: Minor tweaks only
+  - If one metric consistently wrong → down-weight it
+  - If one metric is always right → increase weight
+  - Document changes in 01_Framework_Overview.md
+
+After 30+ trades: Full review
+  - Calculate win rate by score tier
+  - Are 90+ scores winning 70% of time?
+  - Are <70 scores losing 70% of time?
+  - If not → framework needs major adjustment
+
+After 50+ trades: You own the system
+  - You know which metrics matter in YOUR style
+  - You can confidently override framework for macro reasons
+  - You can teach others how to use it
+
+
+RED FLAGS TO SELL IMMEDIATELY
+================================================================================
+
+Framework flags:
+  □ Score drops below 70 for two consecutive quarters
+  □ Company misses earnings guidance
+  □ Profit margin compresses significantly
+  □ Debt levels rising while growth slowing
+
+Technical flags:
+  □ Price breaks below 200-day moving average
+  □ High-volume selling (institutional exit)
+  □ Support levels break down
+
+Thesis flags:
+  □ Company announces strategy change
+  □ CEO/management departure
+  □ New competition emerges
+  □ Regulatory changes negative
+  □ Customer concentration risk materializes
+
+Business flags:
+  □ Revenue growth decelerates below 15%
+  □ Profitability deteriorates
+  □ Free cash flow turns negative
+  □ Customer satisfaction (NPS) declines
+
+
+QUICK TOOLS LIST
+================================================================================
+
+Free tools you need (no credit card):
+  - Finviz: finviz.com (stock screener)
+  - Yahoo Finance: finance.yahoo.com (fundamentals)
+  - TradingView: tradingview.com (charts)
+  - Google Sheets: sheets.google.com (tracking)
+  - Seeking Alpha: seekingalpha.com (analyst research)
+
+Premium tools (optional):
+  - Morningstar Premium: deeper research
+  - TOS (Thinkorswim): advanced scanning
+  - Zacks: earnings surprise analysis
+
+Bookmarks to save:
+  - Finviz screener: https://finviz.com/screener.ashx
+  - Yahoo Finance screener: https://finance.yahoo.com/screener
+  - TradingView: https://www.tradingview.com
+
+
+COMMON MISTAKES TO AVOID
+================================================================================
+
+❌ Don't:
+  - Trade against the framework ("this feels right despite low score")
+  - Skip the stop loss (losses compound otherwise)
+  - Oversize positions (one bad trade can derail entire portfolio)
+  - Chase stocks after huge moves (enter quality at reasonable prices)
+  - Hold losers hoping to recover (take losses and move on)
+  - Ignore valuation (growth traps destroy portfolios)
+  - Trade without documentation (how else do you learn?)
+
+✅ Do:
+  - Follow the framework systematically
+  - Document every trade + thesis
+  - Size positions based on risk, not conviction
+  - Take profits when targets hit
+  - Cut losses at stop levels (no exceptions)
+  - Focus on process, not outcomes
+  - Review monthly (what worked? what didn't?)
+
+
+FRAMEWORK EVOLUTION CHECKLIST (First 3 Months)
+================================================================================
+
+Month 1: Track everything
+  □ Screenshot all entry setups
+  □ Log all trades in spreadsheet
+  □ Document thesis for each position
+  □ Note technical setup that worked
+
+Month 2: Analyze what worked
+  □ Which score tier had best win rate?
+  □ Which technical patterns worked?
+  □ Which sectors were predictable?
+  □ Which sectors were unpredictable?
+
+Month 3: Make first refinements
+  □ Update weights if one factor dominates wins
+  □ Add sector filters if needed
+  □ Adjust entry rules based on what worked
+  □ Document changes made + reasoning
+
+Going forward: Quarterly reviews only
+  □ Major framework changes only happen quarterly
+  □ Daily trading follows current framework
+  □ Avoid moving target syndrome (changing rules too often)
+
+
+EXPECTED OUTCOMES (Don't expect unrealistic returns)
+================================================================================
+
+Conservative portfolio using this framework:
+  - Year 1 win rate: 50-60% (break-even is 50%)
+  - Year 1 CAGR: 15-25% (vs 10% S&P 500 average)
+  - Volatility: 20-30% (higher than index)
+
+Aggressive portfolio (larger positions, sector bets):
+  - Year 1 win rate: 45-55% (requires bigger wins)
+  - Year 1 CAGR: 25-50% (but more volatile)
+  - Volatility: 40-60% (significant drawdowns possible)
+
+Success definition: Beat S&P 500 with lower volatility
+
+Failure definition: Underperform S&P 500 or get wiped out on one trade
+
+This framework = above-average returns with risk management
+Not = get-rich-quick lottery tickets
+
+
+PSYCHOLOGICAL EDGE
+================================================================================
+
+Why this framework works:
+
+1. REMOVES EMOTION
+   - You don't feel like buying (framework says yes/no)
+   - You don't feel like selling (stop loss says exit)
+
+2. FORCES DISCIPLINE
+   - Can't buy without score > 70
+   - Can't override stop loss
+   - Can't overthink entry
+
+3. CREATES ACCOUNTABILITY
+   - Every trade documented
+   - Every thesis on record
+   - Results speak for themselves
+
+4. ENABLES LEARNING
+   - Case studies show what worked
+   - Monthly reviews show patterns
+   - Framework evolves based on data, not gut
+
+The competitive edge isn't complexity.
+It's consistency + systematic approach + documented learning.
+
+Most traders get emotions wrong.
+This framework keeps you in the game long enough to win.
+
+================================================================================

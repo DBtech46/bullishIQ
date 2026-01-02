@@ -1,0 +1,442 @@
+================================================================================
+RESOURCES & LINKS - EVERYTHING YOU NEED
+================================================================================
+
+This file contains all the links, tools, and resources you need to implement
+the framework on any computer.
+
+Save this file. Bookmark these links.
+
+================================================================================
+SCREENING TOOLS (Free)
+================================================================================
+
+FINVIZ - Stock Screener
+  URL: https://finviz.com/screener.ashx
+  Cost: FREE
+  Best for: Fundamental + technical screening
+  What to do:
+    1. Go to screener
+    2. Set filters (revenue growth, P/E, PEG, etc.)
+    3. Export results to CSV
+    4. Import to spreadsheet
+  Recommendation: Use this as your primary screener
+
+
+TRADINGVIEW - Charts + Screener
+  URL: https://www.tradingview.com
+  Cost: FREE (Premium available)
+  Best for: Charting, technical analysis, alerts
+  What to do:
+    1. Create free account
+    2. Search stocks to view charts
+    3. Use screener tool (free version limited)
+    4. Set price alerts
+  Recommendation: Essential for technical confirmation
+
+
+YAHOO FINANCE - Fundamental Data
+  URL: https://finance.yahoo.com/screener
+  Cost: FREE
+  Best for: Pulling fundamental metrics
+  What to do:
+    1. Search any stock ticker
+    2. Click "Statistics" tab
+    3. Find: P/E, PEG, ROE, profit margin, revenue growth
+    4. Use data to score stock
+  Recommendation: Primary source for PEG ratio + fundamentals
+
+
+SEEKING ALPHA - Analyst Research
+  URL: https://seekingalpha.com
+  Cost: FREE (Premium available)
+  Best for: Analyst ratings, earnings analysis
+  What to do:
+    1. Search stock ticker
+    2. View "Ratings" section (bullish/bearish counts)
+    3. Read earnings call transcripts
+    4. Check "Earnings Surprise" history
+  Recommendation: Use to validate bull case
+
+
+MORNINGSTAR - Detailed Research
+  URL: https://www.morningstar.com
+  Cost: FREE (Premium available)
+  Best for: Deep fundamental analysis
+  What to do:
+    1. Search stock
+    2. Review "Financials" section (5-year history)
+    3. Read analyst report
+    4. Check "Economic Moat" assessment
+  Recommendation: Use for moat evaluation
+
+
+THINKORSWIM / TOS - Advanced Trading
+  URL: https://www.thinkorswim.com
+  Cost: FREE (requires brokerage account)
+  Best for: Advanced technical scanning, backtesting
+  What to do:
+    1. Download platform
+    2. Access "Stock Hacker" tool
+    3. Create custom screens
+    4. Set alerts
+  Recommendation: Optional but powerful
+
+
+================================================================================
+FINANCIAL DATA SOURCES
+================================================================================
+
+SEC EDGAR - Official Company Filings
+  URL: https://www.sec.gov/edgar
+  What: 10-K (annual), 10-Q (quarterly), 8-K (material events)
+  Why: Authoritative source, no corporate spin
+  How: Search company name or ticker
+  Best for: Deep dives, understanding business
+
+
+INVESTOR RELATIONS WEBSITES
+  Format: company.com/investor-relations or company.com/ir
+  What: Official announcements, earnings releases, presentations
+  Why: First-hand info from company
+  How: Google "[Company Name] investor relations"
+  Best for: Earnings release + guidance
+
+
+EARNINGS CALL TRANSCRIPTS
+  On: Seeking Alpha, Motley Fool, TradingView
+  What: Word-for-word record of earnings calls
+  Why: Hear management commentary directly
+  How: Search "[TICKER] earnings call transcript"
+  Best for: Understanding management confidence level
+
+
+================================================================================
+RESEARCH & EDUCATIONAL RESOURCES
+================================================================================
+
+MOTLEY FOOL - Stock Recommendations
+  URL: https://www.fool.com
+  Cost: FREE (subscription tier available)
+  Best for: Growth stock ideas, analyst perspectives
+  What you'll find:
+    - "Best stocks to buy now"
+    - "AI stocks to buy" (sector focused)
+    - "10x stock analysis" (past winners breakdown)
+    - Educational guides
+  Use this for: Idea validation + sector research
+
+
+ZACKS INVESTMENT RESEARCH
+  URL: https://www.zacks.com
+  Cost: FREE (premium tier available)
+  Best for: Analyst earnings surprise analysis
+  What you'll find:
+    - Zacks Rank (1-5 stocks with rising estimates)
+    - Earnings surprise history
+    - Consensus estimates
+  Use this for: Validating earnings growth claims
+
+
+MACROTRENDS
+  URL: https://www.macrotrends.net
+  Cost: FREE
+  Best for: Long-term financial history charts
+  What you'll find:
+    - 5-10 year revenue history
+    - EPS charts
+    - Margin trends
+    - Price history
+  Use this for: Seeing long-term trends (is growth accelerating?)
+
+
+STOCKOPEDIA
+  URL: https://www.stockopedia.com
+  Cost: FREE (premium available)
+  Best for: Value/quality screen tutorials
+  What you'll find:
+    - Educational guides
+    - Stock screening methodology
+    - Screener tools
+  Use this for: Learning advanced screening
+
+
+================================================================================
+NEWS & MARKET CONTEXT
+================================================================================
+
+CNBC - Technology & Market News
+  URL: https://www.cnbc.com
+  Cost: FREE
+  Best for: Breaking news, market context
+  Recommendation: Bookmark and check daily
+
+
+MARKETWATCH - Financial Markets
+  URL: https://www.marketwatch.com
+  Cost: FREE
+  Best for: Market analysis, earnings coverage
+  Recommendation: Use for market sentiment
+
+
+BLOOMBERG - Premium News
+  URL: https://www.bloomberg.com
+  Cost: Paid (free limited articles)
+  Best for: Professional-level analysis
+  Recommendation: Read occasional articles
+
+
+INVESTOR RELATIONS NEWS AGGREGATORS
+  URLs: Yahoo Finance News, Seeking Alpha News, MarketWatch News
+  What: Aggregated company news + alerts
+  How: Search "[TICKER]" and check news feed
+  Recommendation: Set Google Alerts for watched stocks
+
+
+================================================================================
+SPREADSHEET & TRACKING TOOLS
+================================================================================
+
+GOOGLE SHEETS - Free Cloud Spreadsheet
+  URL: https://sheets.google.com
+  Cost: FREE
+  Best for: Tracking stocks, watchlist, trades
+  Why: Auto-save, accessible from any device, shareable
+  Recommendation: PRIMARY TOOL - use this for all tracking
+
+  Features:
+    - GOOGLEFINANCE function (pull live stock data)
+    - Share with others
+    - Mobile app access
+    - Unlimited versions
+
+
+MICROSOFT EXCEL - Premium Spreadsheet
+  Cost: $70 or $100/year (Microsoft 365)
+  Best for: Complex calculations, offline work
+  Why: More powerful than Sheets, works offline
+  Recommendation: OPTIONAL - Sheets is sufficient for most
+
+
+================================================================================
+SETTING UP YOUR SYSTEM
+================================================================================
+
+STEP 1: Create Google Drive Folder
+  1. Go to drive.google.com
+  2. Create new folder: "Stock System"
+  3. Upload all system files here
+  4. Share with yourself (multiple devices)
+
+STEP 2: Create Google Sheets
+  1. Create sheet: "Watchlist"
+  2. Add columns from 03_Content_Templates.md
+  3. Setup formulas:
+     - =GOOGLEFINANCE("TICKER", "price")
+     - =GOOGLEFINANCE("TICKER", "pe")
+     - =GOOGLEFINANCE("TICKER", "marketcap")
+
+STEP 3: Bookmark Key Links
+  Create browser bookmark folder: "Stock Trading"
+  Save:
+    - Finviz screener
+    - TradingView
+    - Yahoo Finance
+    - Seeking Alpha
+
+
+STEP 4: Set Up Alerts
+  Google Alerts (for news):
+    1. Go to google.com/alerts
+    2. Create alert: "[TICKER]"
+    3. Frequency: Daily
+    4. Receive to email
+
+  Price Alerts:
+    1. TradingView (free with account)
+    2. Yahoo Finance (free)
+    3. TOS/Thinkorswim (if using platform)
+
+
+STEP 5: Email Setup
+  Create email folder structure:
+    - Trading Ideas
+    - Due Diligence
+    - Earnings Announcements
+    - Market Themes
+
+
+================================================================================
+REFERENCE MATERIAL FOR LEARNING
+================================================================================
+
+THE MOTLEY FOOL GUIDES
+  Topics: High-growth stocks, AI stocks, value investing, risk management
+  How to access: fool.com/investing/[topic]
+  Why: Excellent at explaining investment concepts
+  Recommendation: Read 5-10 articles on high-growth investing
+
+
+INVESTOPEDIA - Investment Education
+  URL: https://www.investopedia.com
+  What: Definitions, guides, tutorials
+  Topics: P/E ratio, PEG ratio, valuation, technical analysis
+  How: Search any investment term
+  Recommendation: Reference for any terms you're unclear on
+
+
+BOGLEHEADS FORUM - Investor Community
+  URL: https://www.bogleheads.org/forum
+  What: Q&A from experienced investors
+  Topics: Stock analysis, portfolio management, risk
+  Recommendation: Check for discussions on your stocks
+
+
+STOCKTWITS - Retail Investor Community
+  URL: https://stocktwits.com
+  What: Retail trader sentiment, ideas, discussion
+  Caution: Often emotional/speculative
+  Recommendation: Use to gauge sentiment, not for analysis
+
+
+================================================================================
+QUARTERLY EARNINGS CALENDAR
+================================================================================
+
+WHERE TO FIND EARNINGS DATES:
+
+Option 1: Yahoo Finance
+  URL: finance.yahoo.com
+  Search stock → Click "Calendar" tab
+  See: Next earnings date + last quarter results
+
+Option 2: Seeking Alpha
+  URL: seekingalpha.com
+  Search stock → "Calendar" section shows earnings
+
+Option 3: Earnings Whispers
+  URL: earningswhispers.com
+  Most comprehensive earnings calendar
+  Shows consensus estimates + surprises
+
+ACTION: Check earnings calendar every Monday
+        Mark which stocks you own have earnings
+
+
+================================================================================
+BACKUP & CLOUD STORAGE
+================================================================================
+
+GOOGLE DRIVE - Primary Cloud Storage
+  URL: https://drive.google.com
+  Cost: 15 GB FREE (100 GB = $20/year)
+  What to store:
+    - All system files
+    - Google Sheets (watchlist, trades)
+    - Research notes
+    - Screenshots of charts
+  Recommendation: Use for daily backups
+
+
+DROPBOX - Alternative Cloud Storage
+  URL: https://www.dropbox.com
+  Cost: 2 GB FREE (2 TB = $12/month)
+  What to store:
+    - Backup of all system files
+    - Export of spreadsheets
+  Recommendation: OPTIONAL second backup
+
+
+EXTERNAL HARD DRIVE
+  Cost: $50-100
+  What to store:
+    - Complete backup of system
+    - All historical data
+    - Research files
+  Recommendation: Get one for disaster recovery
+
+
+================================================================================
+WHEN YOU GET STUCK - TROUBLESHOOTING LINKS
+================================================================================
+
+GOOGLING YOUR QUESTION:
+  Format: "[Problem] + stock market" + "how to"
+  Examples:
+    - "how to calculate PEG ratio stock market"
+    - "how to read earnings report"
+    - "how to find P/E ratio investing"
+  Recommendation: 90% of questions are answered on Google
+
+
+YOUTUBE TUTORIALS:
+  Search: "[Concept] explained" or "[Tool] tutorial"
+  Examples:
+    - "PEG ratio explained"
+    - "TradingView tutorial"
+    - "Finviz screener tutorial"
+  Recommendation: YouTube has excellent visual explanations
+
+
+REDDIT COMMUNITIES:
+  Subreddits:
+    - r/stocks (quality discussion)
+    - r/investing (long-term focus)
+    - r/stockmarket (general discussion)
+  Recommendation: Good for getting advice on specific stocks
+
+
+================================================================================
+TOOLS NOT TO USE (Time Wasters)
+================================================================================
+
+❌ Don't use:
+  - Stock tips from random Twitter accounts ( 95% wrong)
+  - "Stock alerts" services (they're trying to pump their holdings)
+  - Penny stock screeners (too much risk)
+  - Message boards for investment advice (emotional, not analytical)
+  - Telegram stock signals (scams)
+
+✓ Focus on:
+  - Your framework (which works)
+  - Official data (SEC, company IR, Yahoo)
+  - Analyst consensus (Zacks, Seeking Alpha)
+  - Your own analysis (don't outsource thinking)
+
+
+================================================================================
+FINAL SETUP CHECKLIST
+================================================================================
+
+□ Tools installed:
+  □ Finviz bookmarked
+  □ TradingView account created
+  □ Google Sheets account active
+  □ Yahoo Finance bookmarked
+  □ Seeking Alpha bookmarked
+
+□ Spreadsheets created:
+  □ Watchlist sheet started
+  □ Trades tracking sheet created
+  □ Formulas added for live data
+
+□ Alerts set up:
+  □ Google Alerts for 3 stocks
+  □ Price alerts for watchlist
+  □ Earnings calendar checked
+
+□ System files organized:
+  □ IDEAS folder set up (MU.txt, BROS.txt, CRWV.txt)
+  □ SYSTEM folder set up (4 markdown files)
+  □ MISC folder set up (reference guides)
+  □ Backup to Google Drive
+
+□ Resources bookmarked:
+  □ Finviz screener
+  □ TradingView
+  □ Yahoo Finance
+  □ Seeking Alpha
+
+You're ready to go. Start screening today.
+
+================================================================================
